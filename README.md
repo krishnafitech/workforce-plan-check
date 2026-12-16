@@ -33,6 +33,10 @@ workforce-plan-check demo --out demo_data
 
 This writes synthetic `hr_workers.csv` and `plan_personnel.csv` and runs the check on them.
 
+## Demo output
+
+`docs/demo` holds the output of `workforce-plan-check demo --out docs/demo`: the synthetic input files, the reports, and `demo_output.txt` with what the command prints. All names and numbers are invented.
+
 ## Run on your files
 
 ```
@@ -48,11 +52,17 @@ Output:
 - `workforce_issues.csv`: one row per issue with type, severity, detail, monthly impact and action
 - `summary.md`: counts and impact by issue type
 
+## Known limits
+
+- Works on two CSV extracts: the HR worker list and the plan personnel sheet.
+- Monthly cost impact uses salary / 12 x FTE. Benefits and taxes are not included.
+- Worker IDs must match between the two files.
+
 ## Tests
 
 ```
-pip install -e ".[test]"
-pytest
+pip install -r requirements-dev.txt
+python -m pytest -q
 ```
 
 ## Notes

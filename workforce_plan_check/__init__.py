@@ -2,4 +2,4 @@
 from .core import Settings, check, summarize
 
 __all__ = ["Settings", "check", "summarize"]
-__version__ = "0.1.0"
+__version__ = "1.0.0"
