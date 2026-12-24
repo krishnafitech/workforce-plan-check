@@ -1,0 +1,19 @@
+# Workforce plan check
+
+As of 2026-07-01.
+
+Issues found: 36. Net monthly cost impact: -1,146,420.
+
+| Issue type | Severity | Workers | Monthly impact |
+|---|---|---|---|
+| Missing new hire | High | 6 | 877,415 |
+| Leaver still in plan | High | 5 | -765,917 |
+| Duplicate in plan | High | 2 | -281,084 |
+| Not found in HR | High | 2 | -199,000 |
+| TBH start date passed | Medium | 4 | -666,668 |
+| FTE mismatch | Medium | 3 | -242,083 |
+| Salary out of date | Medium | 10 | 130,917 |
+| Cost center transfer | Low | 4 | 0 |
+
+A positive impact means the plan is understated. A negative impact means it is overstated.
+
